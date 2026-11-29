@@ -1,0 +1,150 @@
+parameter,value,notes
+beta_CN,0.08,community force of non-resistant infection; calibrated effective coefficient
+beta_CR,0.08,community force of aggregate-AMR infection; calibrated effective coefficient; base resistant/non-resistant transmission ratio = 1.00
+beta_HN,0.16,hospital force of non-resistant infection; set as calibrated hospital coefficient equal to 2*beta_CN in base case
+beta_HR,0.16,hospital force of aggregate-AMR infection; calibrated effective coefficient; base resistant/non-resistant transmission ratio = 1.00
+delta_CN,0.015,net daily progression from community non-resistant carriage/exposure to symptomatic disease
+delta_CR,0.02,net daily progression from community resistant carriage/exposure to symptomatic disease
+delta_HN,0.025,net daily progression from hospital non-resistant carriage/exposure to symptomatic disease
+delta_HR,0.033,net daily progression from hospital resistant carriage/exposure to symptomatic disease
+theta_CN,0.035,hospitalisation probability for community-acquired non-resistant symptomatic disease
+theta_CR,0.06,hospitalisation probability for community-acquired resistant symptomatic disease
+rho_CN,0.2,"community recovery probability, non-resistant"
+rho_CR,0.167,"community recovery probability, resistant"
+rho_CHN,0.1044,hospital recovery probability for community-acquired non-resistant disease
+rho_CHR,0.087,hospital recovery probability for community-acquired resistant disease
+rho_HN,0.1044,hospital recovery probability for hospital-acquired non-resistant disease
+rho_HR,0.087,hospital recovery probability for hospital-acquired resistant disease
+phi_H,0.7,proportion of hospital-recovered agents returning to hospital susceptible pool after waning
+omega,0.011111111111111112,"daily waning immunity rate, 1/90 days"
+gamma,0.2873,daily non-pneumococcal hospital discharge probability
+kappa,0.0005,daily non-pneumococcal admission probability
+alpha_C,0.06,calibrated effective per-course within-host resistance-selection probability conditional on an antibiotic course start in community
+alpha_H,0.12,calibrated effective per-course within-host resistance-selection probability conditional on an antibiotic course start in hospital
+ABX_C,0.60,probability that a symptomatic community pneumococcal episode starts an antibiotic course when first assessed; applied once per episode/setting
+ABX_H,0.95,probability that a symptomatic hospital pneumococcal episode starts an antibiotic course when first assessed; applied once per episode/setting
+travel_prob,0.05,daily travel probability for mobile community agents; alias probtravel accepted
+return_home_prob,0.8,daily return-home probability; alias probreturn accepted
+prog_child_mult,2.0,child progression multiplier
+prog_elderly_mult,1.8,elderly progression multiplier
+prog_ic_mult,1.6,immunocompromised progression multiplier
+theta_child_mult,1.5,child hospitalisation multiplier
+theta_elderly_mult,2.0,elderly hospitalisation multiplier
+theta_ic_mult,1.8,immunocompromised hospitalisation multiplier
+ses_prog_q1_mult,1.2,SES progression multiplier Q1
+ses_prog_q2_mult,1.1,SES progression multiplier Q2
+ses_prog_q3_mult,1.0,SES progression multiplier Q3
+ses_prog_q4_mult,0.95,SES progression multiplier Q4
+ses_prog_q5_mult,0.9,SES progression multiplier Q5
+ses_theta_q1_mult,1.25,SES hospitalisation multiplier Q1
+ses_theta_q2_mult,1.1,SES hospitalisation multiplier Q2
+ses_theta_q3_mult,1.0,SES hospitalisation multiplier Q3
+ses_theta_q4_mult,0.95,SES hospitalisation multiplier Q4
+ses_theta_q5_mult,0.9,SES hospitalisation multiplier Q5
+ses_abx_q1_mult,1.274,IMD Q1 antibiotic-course multiplier; Q1 is most deprived; log-linear interpolation constrained to ESPAUR Q1/Q5 contrast
+ses_abx_q2_mult,1.119,SES antibiotic exposure multiplier Q2
+ses_abx_q3_mult,0.983,SES antibiotic exposure multiplier Q3
+ses_abx_q4_mult,0.864,SES antibiotic exposure multiplier Q4
+ses_abx_q5_mult,0.759,IMD Q5 antibiotic-course multiplier; Q5 is least deprived
+ses_vacc_q1_mult,0.85,SES vaccination uptake multiplier Q1
+ses_vacc_q2_mult,0.95,SES vaccination uptake multiplier Q2
+ses_vacc_q3_mult,1.0,SES vaccination uptake multiplier Q3
+ses_vacc_q4_mult,1.05,SES vaccination uptake multiplier Q4
+ses_vacc_q5_mult,1.1,SES vaccination uptake multiplier Q5
+ses_mixing,0.60,within-IMD mixing weight used when no external SES mixing matrix is supplied
+catch_mixing,0.70,within-catchment mixing weight used when no external catchment mixing matrix is supplied
+catchment_from_ses,true,enable catchment assignment conditional on SES
+catchment_ses_match,0.70,probability that home catchment is aligned with home IMD quintile
+stewardship_ABX_C_mult,0.812,antibiotic stewardship multiplier for ABX_C
+stewardship_ABX_H_mult,0.757,antibiotic stewardship multiplier for ABX_H
+stewardship_alpha_C_mult,0.811,stewardship multiplier for alpha_C
+stewardship_alpha_H_mult,0.734,stewardship multiplier for alpha_H
+lower_admission_theta_CN_mult,0.65,lower admission multiplier for theta_CN
+lower_admission_theta_CR_mult,0.65,lower admission multiplier for theta_CR
+vacc_on,false,baseline vaccination scenario switch
+targeted_vaccination,false,targeted vaccination switch
+priority_ses,-1,"priority SES quintile, 0-based; -1 means all"
+priority_catchment,-1,"priority catchment, 0-based; -1 means all"
+target_child_d1,0.95,prespecified ideal policy target for child dose 1 coverage; not observed current English coverage
+target_child_d2,0.95,prespecified ideal policy target for child dose 2 coverage; not observed current English coverage
+target_elderly,0.85,prespecified ideal policy target for older-adult vaccination coverage; not observed current English coverage
+target_ic,0.75,prespecified ideal policy target for immunocompromised booster coverage; not observed current English coverage
+child_dose1_day,112,first childhood dose age threshold
+child_dose2_day,365,childhood booster age threshold
+VE_child1_acq,0.30,child dose 1 VE against acquisition
+VE_child1_prog,0.60,child dose 1 VE against progression
+VE_child1_hosp,0.35,child dose 1 VE against hospitalisation
+VE_child2_acq,0.60,child booster VE against acquisition
+VE_child2_prog,0.90,child booster VE against progression
+VE_child2_hosp,0.65,child booster VE against hospitalisation
+VE_elderly_acq,0.30,elderly vaccine VE against acquisition
+VE_elderly_prog,0.40,elderly vaccine VE against progression
+VE_elderly_hosp,0.35,elderly vaccine VE against hospitalisation
+VE_ic_boost_acq,0.30,IC booster VE against acquisition
+VE_ic_boost_prog,0.13,IC booster VE against progression
+VE_ic_boost_hosp,0.25,IC booster VE against hospitalisation
+days,1825,default simulation follow-up duration (5 years)
+runs,100,default stochastic runs; command-line --runs overrides this if supplied
+seed,123,base RNG seed
+write_every,1,output writing interval
+resistance_parameters_calibrated,true,aggregate-AMR resistance mechanism calibrated and frozen for the base case
+background_ABX_C,0.00171,background/incidental community antibiotic-course starts per person-day while pneumococcal carriage is present
+background_ABX_H,0.0746,background/incidental hospital antibiotic-course starts per untreated patient-day while pneumococcal carriage is present
+abx_course_days_C,5,base community antibiotic-course duration in days
+abx_course_days_H,5,base hospital antibiotic-course duration in days
+abx_carriage_clear_mult_N,1.71,antibiotic-associated carriage-clearance hazard multiplier for non-resistant pneumococci
+abx_carriage_clear_mult_R,1.40,antibiotic-associated carriage-clearance hazard multiplier for resistant pneumococci
+demography_on,true,enable independent births and all-cause deaths
+annual_birth_rate,0.009684528003193443,annual births per person; England 2024 live births divided by mid-year population
+mortality_q0,0.004318,"annual all-cause mortality probability, age 0"
+mortality_q1_4,0.00013775,"annual all-cause mortality probability, ages 1-4"
+mortality_q5_14,0.00008440,"annual all-cause mortality probability, ages 5-14"
+mortality_q15_24,0.00029795,"annual all-cause mortality probability, ages 15-24"
+mortality_q25_44,0.000848275,"annual all-cause mortality probability, ages 25-44"
+mortality_q45_64,0.004403825,"annual all-cause mortality probability, ages 45-64"
+mortality_q65_74,0.01514330,"annual all-cause mortality probability, ages 65-74"
+mortality_q75_84,0.04311275,"annual all-cause mortality probability, ages 75-84"
+mortality_q85_94,0.14155435,"annual all-cause mortality probability, ages 85-94"
+mortality_q95plus,0.29518858333333337,"annual all-cause mortality probability, age 95+"
+child_clinical_max_age_days,1095,children aged 0-2 years represented up to the third birthday
+elderly_min_age_days,23725,65 years in model days
+initial_elderly_max_age_days,32850,upper age used for initial elderly-age sampling (90 years)
+pathway_tracking_on,true,enable transmission-pathway and resistance-selection tracing
+pathway_bin_days,365,aggregation window for pathway tracing
+minimal_output,false,full main-analysis output; true reserved for calibration diagnostics
+stewardship_on,false,baseline intervention toggle
+lower_admission_on,false,baseline intervention toggle
+awareness_on,false,baseline intervention toggle
+awareness_beta_C_mult,0.86,public-health awareness multiplier applied equally to beta_CN and beta_CR
+vacc_initialise_at_target,false,false = new programme; true = established programme when vaccination is active
+vacc_start_day,0,vaccination programme start day
+vacc_rollout_days,365,catch-up/rollout interval for a new vaccination programme
+burn_in_days,0,main epidemiological runs use no unrecorded burn-in
+preschool_max_age_days,1825,transmission age-band boundary: ages 0-4
+school_max_age_days,6570,transmission age-band boundary: ages 5-17
+child_source_mult,1.0,preschool source infectious-pressure multiplier
+school_source_mult,1.0,school-age source infectious-pressure multiplier
+adult_source_mult,1.0,adult source infectious-pressure multiplier
+elderly_source_mult,1.0,elderly source infectious-pressure multiplier
+child_recipient_mult,3.0,preschool recipient acquisition multiplier
+school_recipient_mult,1.5,school-age recipient acquisition multiplier
+adult_recipient_mult,1.0,adult recipient acquisition multiplier
+elderly_recipient_mult,1.0,elderly recipient acquisition multiplier
+carriage_clear_child,0.0196078431372549,daily spontaneous carriage-clearance probability for preschool children
+carriage_clear_school,0.04,daily spontaneous carriage-clearance probability for school-age children
+carriage_clear_adult,0.0526315789473684,daily spontaneous carriage-clearance probability for adults
+carriage_clear_elderly,0.0526315789473684,daily spontaneous carriage-clearance probability for older adults
+carriage_clear_hospital_mult,1.0,multiplier on spontaneous carriage clearance in hospital
+carriage_clear_to_recovered,false,false means spontaneous carriage clearance returns to susceptible state
+established_child_vacc_max_age_days,1825,max child age retaining vaccine-derived protection at start of established programme
+rollout_child_catchup_max_age_days,1825,max child age eligible for catch-up during new-programme rollout
+seasonality_on,true,enable annual seasonal forcing
+seasonal_beta_amp,0.00,seasonal amplitude on transmission coefficients
+seasonal_delta_amp,0.575,seasonal amplitude on progression to symptomatic disease
+seasonal_peak_day,23,peak day within a 365-day model year
+VE_child1_source,0.20,reduction in onward infectious pressure after child dose 1
+VE_child2_source,0.39,reduction in onward infectious pressure after child dose 2
+VE_elderly_source,0.00,older-adult vaccine source-pressure effect in base case
+VE_ic_boost_source,0.00,immunocompromised booster source-pressure effect in base case
+vacc_resistant_effect_scale,1.0,same vaccine transmission effect for resistant and non-resistant phenotypes in base case
+run_offset,0,offset for independent parallel stochastic-run jobs
